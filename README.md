@@ -99,3 +99,7 @@ Muse 是 Meta 的个人智能体，「空间」（Space）是它最有意思的�
 新增玩法与变更记录在 [CHANGELOG.md](CHANGELOG.md)。结构化数据在 [data/ideas.json](data/ideas.json)。
 
 当前版本：v2026.12.17
+
+## 友链
+
+- [LINUX DO](https://linux.do/)
