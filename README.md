@@ -1,12 +1,12 @@
 # Muse 空间玩法大合集
 
-[![玩法数量](https://img.shields.io/badge/%E7%8E%A9%E6%B3%95-300-blue.svg)](categories/)
+[![玩法数量](https://img.shields.io/badge/%E7%8E%A9%E6%B3%95-294-blue.svg)](categories/)
 [![分类](https://img.shields.io/badge/%E5%88%86%E7%B1%BB-6-green.svg)](#分类目录)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#投稿新玩法)
 [![Last commit](https://img.shields.io/github/last-commit/hhhyyyy99/muse-spaces?style=flat-square)](https://github.com/hhhyyyy99/muse-spaces/commits/master)
 [![GitHub stars](https://img.shields.io/github/stars/hhhyyyy99/muse-spaces?style=social)](https://github.com/hhhyyyy99/muse-spaces/stargazers)
 
-> 300 个可以直接抄作业的 Muse 空间玩法，每条都附一句现成的提示词，复制发给你的 Muse，就能生成同款空间。
+> 294 个可以直接抄作业的 Muse 空间玩法，每条都附一句现成的提示词，复制发给你的 Muse，就能生成同款空间。
 
 Muse 是 Meta 的个人智能体，「空间」（Space）是它最有意思的功能之一：你用一句话描述想要什么，它就给你生成一个专属小应用，放在侧边栏里随时打开用——每日看板、记账本、习惯打卡、旅行计划、价格追踪，都不用写代码。
 
@@ -54,9 +54,9 @@ Muse 是 Meta 的个人智能体，「空间」（Space）是它最有意思的�
 
 | 分类 | 里面有什么 | 数量 | 入口 |
 | --- | --- | ---: | --- |
-| 效率看板 | 每日看板、任务清单、项目面板、邮件分诊这类帮你管事的 | 61 | [查看](categories/productivity.md) |
-| 生活收藏 | 餐厅收藏、旅行计划、购物清单、家庭库存这类过日子的 | 55 | [查看](categories/life.md) |
-| 游戏好玩 | 小游戏、虚拟房间、默契问答这类纯玩的 | 52 | [查看](categories/games.md) |
+| 效率看板 | 每日看板、任务清单、项目面板、邮件分诊这类帮你管事的 | 57 | [查看](categories/productivity.md) |
+| 生活收藏 | 餐厅收藏、旅行计划、购物清单、家庭库存这类过日子的 | 54 | [查看](categories/life.md) |
+| 游戏好玩 | 小游戏、虚拟房间、默契问答这类纯玩的 | 51 | [查看](categories/games.md) |
 | 创作内容 | 选题库、内容日历、短视频分镜这类做内容的 | 49 | [查看](categories/creation.md) |
 | 健康学习 | 习惯打卡、阅读成长、单词卡、运动记录这类自律的 | 35 | [查看](categories/health-learning.md) |
 | 极客进阶 | 提示词库、模板库、自动化工作台这类给爱折腾的人的 | 48 | [查看](categories/geek.md) |
@@ -73,6 +73,7 @@ Muse 是 Meta 的个人智能体，「空间」（Space）是它最有意思的�
 - **参考视频拆解克隆剪辑提示词卡**（创作内容）— 按时间、镜头和声音拆解参考视频再复刻
 - **与 Muse 对战四子棋和单挑德州扑克**（游戏好玩）— Muse 坐对面陪你下四子棋、打单挑德州扑克
 - **安卓多开隔离 Muse 实例管理板**（极客进阶）— 未 Root 手机多开隔离 Muse 实例，数据互不串
+
 
 ## 常见问题
 
