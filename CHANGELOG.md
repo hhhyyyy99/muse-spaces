@@ -4,6 +4,16 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号采用日期格式 `vYYYY.MM.DD`。
 
+## [v2027.01.01] - 2027-01-01
+
+### 新增
+
+- 11 个玩法，共 523 个。
+- **效率看板**（3）：Muse Planner项目与日常规划台、家庭订阅总账页、懂排班的每日简报
+- **游戏好玩**（4）：Starfall Orbit 小型街机游戏、Deadreckoning 海上网格游戏、Wappo Hotel 多人虚拟酒店、The Envoys 双人谈判游戏
+- **创作内容**（1）：Granny's Tales 亲人声音讲故事
+- **极客进阶**（3）：yt-dlp 视频与 MP3 下载空间、智能插座咖啡壶状态牌、muse-talk角色语音表情聊天空间
+
 ## [v2026.12.31] - 2026-12-31
 
 ### 新增
