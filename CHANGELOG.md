@@ -4,6 +4,18 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号采用日期格式 `vYYYY.MM.DD`。
 
+## [v2027.01.02] - 2027-01-02
+
+### 新增
+
+- 13 个玩法，共 536 个。
+- **效率看板**（2）：摔角必看比赛清单与冠军变更追踪、Muse Task Board 三栏任务看板
+- **生活收藏**（1）：邮轮旅行倒计时与港口应急页
+- **游戏好玩**（2）：The Third Carol 圣诞谋杀谜案、The Liar's Almanac 两真一假
+- **创作内容**（2）：A Daily Podcast 每日专属播客、会说话眨眼的角色工作看板
+- **健康学习**（2）：Study Recorder 番茄学习记录、步数与睡眠养成的虚拟宠物
+- **极客进阶**（4）：Muse 3D电子搭子小房间、Google Sheets 定时任务审计台、Ref-to-3D Studio 参考图转3D模型、Muse Code 仿 Claude Code 外壳
+
 ## [v2027.01.01] - 2027-01-01
 
 ### 新增

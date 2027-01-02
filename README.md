@@ -1,12 +1,12 @@
 # Muse 空间玩法大合集
 
-[![玩法数量](https://img.shields.io/badge/%E7%8E%A9%E6%B3%95-523-blue.svg)](categories/)
+[![玩法数量](https://img.shields.io/badge/%E7%8E%A9%E6%B3%95-536-blue.svg)](categories/)
 [![分类](https://img.shields.io/badge/%E5%88%86%E7%B1%BB-6-green.svg)](#分类目录)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#投稿新玩法)
 [![Last commit](https://img.shields.io/github/last-commit/hhhyyyy99/muse-spaces?style=flat-square)](https://github.com/hhhyyyy99/muse-spaces/commits/master)
 [![GitHub stars](https://img.shields.io/github/stars/hhhyyyy99/muse-spaces?style=social)](https://github.com/hhhyyyy99/muse-spaces/stargazers)
 
-> 523 个可以直接抄作业的 Muse 空间玩法，每条都附一句现成的提示词，复制发给你的 Muse，就能生成同款空间。
+> 536 个可以直接抄作业的 Muse 空间玩法，每条都附一句现成的提示词，复制发给你的 Muse，就能生成同款空间。
 
 Muse 是 Meta 的个人智能体，「空间」（Space）是它最有意思的功能之一：你用一句话描述想要什么，它就给你生成一个专属小应用，放在侧边栏里随时打开用——每日看板、记账本、习惯打卡、旅行计划、价格追踪，都不用写代码。
 
@@ -54,25 +54,25 @@ Muse 是 Meta 的个人智能体，「空间」（Space）是它最有意思的�
 
 | 分类 | 里面有什么 | 数量 | 入口 |
 | --- | --- | ---: | --- |
-| 效率看板 | 每日看板、任务清单、项目面板、邮件分诊这类帮你管事的 | 98 | [查看](categories/productivity.md) |
-| 生活收藏 | 餐厅收藏、旅行计划、购物清单、家庭库存这类过日子的 | 90 | [查看](categories/life.md) |
-| 游戏好玩 | 小游戏、虚拟房间、默契问答这类纯玩的 | 100 | [查看](categories/games.md) |
-| 创作内容 | 选题库、内容日历、短视频分镜这类做内容的 | 77 | [查看](categories/creation.md) |
-| 健康学习 | 习惯打卡、阅读成长、单词卡、运动记录这类自律的 | 67 | [查看](categories/health-learning.md) |
-| 极客进阶 | 提示词库、模板库、自动化工作台这类给爱折腾的人的 | 91 | [查看](categories/geek.md) |
+| 效率看板 | 每日看板、任务清单、项目面板、邮件分诊这类帮你管事的 | 100 | [查看](categories/productivity.md) |
+| 生活收藏 | 餐厅收藏、旅行计划、购物清单、家庭库存这类过日子的 | 91 | [查看](categories/life.md) |
+| 游戏好玩 | 小游戏、虚拟房间、默契问答这类纯玩的 | 102 | [查看](categories/games.md) |
+| 创作内容 | 选题库、内容日历、短视频分镜这类做内容的 | 79 | [查看](categories/creation.md) |
+| 健康学习 | 习惯打卡、阅读成长、单词卡、运动记录这类自律的 | 69 | [查看](categories/health-learning.md) |
+| 极客进阶 | 提示词库、模板库、自动化工作台这类给爱折腾的人的 | 95 | [查看](categories/geek.md) |
 
 ## 最新收录
 
-- **muse-talk角色语音表情聊天空间**（极客进阶）— 和角色语音聊天，回复逐句朗读、表情同步切换
-- **Granny's Tales 亲人声音讲故事**（创作内容）— 用亲人的声音讲世界各地的故事，留成故事栏目
-- **The Envoys 双人谈判游戏**（游戏好玩）— 两人各带一个AI谈判，信息差决定胜负
-- **Wappo Hotel 多人虚拟酒店**（游戏好玩）— 多人在线的虚拟酒店，能走动聊天串房间
-- **Deadreckoning 海上网格游戏**（游戏好玩）— 海上网格棋盘游戏，点格子行动不用报坐标
-- **Starfall Orbit 小型街机游戏**（游戏好玩）— 随手打开就能玩的小型街机游戏
-- **懂排班的每日简报**（效率看板）— 简报先看懂你的排班，再安排班前班后事项
-- **智能插座咖啡壶状态牌**（极客进阶）— 智能插座告诉你咖啡壶开没开，不用跑厨房
-- **家庭订阅总账页**（效率看板）— 家庭订阅一页总账，续费前逐项核对
-- **Muse Planner项目与日常规划台**（效率看板）— 项目、惯例、笔记和日历放进同一个规划台
+- **Muse Code 仿 Claude Code 外壳**（极客进阶）— 熟悉的布局管项目，用量快耗尽时交接切换
+- **邮轮旅行倒计时与港口应急页**（生活收藏）— 倒计时、逐日行程和每个港口的应急信息一页看全
+- **Ref-to-3D Studio 参考图转3D模型**（极客进阶）— 喂几张参考图，生成带纹理的 3D 模型导出到 Blender
+- **Google Sheets 定时任务审计台**（极客进阶）— 每个定时任务回写一行，逾期未跑自动标出
+- **步数与睡眠养成的虚拟宠物**（健康学习）— 走路攒 XP，睡眠好坏影响宠物心情
+- **会说话眨眼的角色工作看板**（创作内容）— 陪伴角色陪你推看板，还有日报和周报
+- **Study Recorder 番茄学习记录**（健康学习）— 按科目计时，连续天数和分数推移一页看清
+- **Muse Task Board 三栏任务看板**（效率看板）— 待办、进行中、完成三栏拖动，数据可导入导出
+- **A Daily Podcast 每日专属播客**（创作内容）— 每天早上为你生成一期专属播客
+- **The Liar's Almanac 两真一假**（游戏好玩）— 组队投票猜哪条是假话，揭晓前先表态
 
 ## 常见问题
 
@@ -98,4 +98,4 @@ Muse 是 Meta 的个人智能体，「空间」（Space）是它最有意思的�
 
 新增玩法与变更记录在 [CHANGELOG.md](CHANGELOG.md)。结构化数据在 [data/ideas.json](data/ideas.json)。
 
-当前版本：v2027.01.01
+当前版本：v2027.01.02
